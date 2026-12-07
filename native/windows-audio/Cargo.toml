@@ -9,7 +9,7 @@ vsn-audio-core = { path = "../audio-core" }
 
 [target.'cfg(windows)'.dependencies]
 windows-core = "0.62.2"
-windows = { version = "0.62.2", features = [
+windows = { version = "0.101.0", features = [
   "Win32_Foundation",
   "Win32_Media_Audio",
   "Win32_Security",
